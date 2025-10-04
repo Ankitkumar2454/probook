@@ -16,7 +16,7 @@ export default function RootLayout() {
         <Stack initialRouteName="splash">
           <Stack.Screen name="splash" options={{ animation: 'fade', headerShown: false }} />
           <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
-          {/* <Stack.Screen name="index" options={{ title: 'Home' }} /> */}
+          <Stack.Screen name="index" />
           <Stack.Screen name="(pages)/login" options={{ headerShown: false }} />
           <Stack.Screen name="(pages)/verifyOtp" options={{ headerShown: false }} />
           <Stack.Screen name="(pages)/verifyMpin" options={{ headerShown: false }} />
